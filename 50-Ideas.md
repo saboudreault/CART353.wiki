@@ -1,7 +1,5 @@
 1. You walk through an all-white environment populated with everyday objects telling you dirty jokes.
-
 2. You are falling in a pit, and every time you seem to hit the bottom, you crush it and keep falling again.
-
 3. An endless runner in which the runner is centred and you can't see the environment. You can walk or run, but it will only change the speed of the elements coming through you.
 4. A tongue-kissing simulator, you are a tongue stretching out to the sky, looking for other friendly tongues to play with. You have to danse and complete rhythm events to seduce other tongues.
 5. You're typing words that keep on collapsing as you're typing them. The letters collect at the bottom of the screen and eventually pile up and fill the screen.
