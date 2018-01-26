@@ -4,14 +4,14 @@ Sharks and Danger (working title)
 ## Concept
 A sentient webpage that is dependent on you to survive. You need to attend to it every now and then and spend time with it. The page will be created by the user, and will grow, evolve, wither and die.
 
-# Sources & inspiration
+## Sources & inspiration
 asdf
 
-# Similar work
+## Similar work
 asdf
 
-# Computational components
+## Computational components
 asdf
 
-# UML diagram
+## UML diagram
 asdf
