@@ -1,5 +1,5 @@
 # Title
-Correspondence (working title)
+Sentient Webpage (working title)
 
 ## Concept
 A sentient webpage that is dependent on you to survive. You need to attend to it every now and then and spend time with it. The page will be created by the user, and will grow, evolve, wither and eventually die.
