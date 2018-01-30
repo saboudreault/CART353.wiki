@@ -42,6 +42,7 @@ My target visuals. Blank page; white noise soundscape; something in the middle. 
 * [Mountain](https://www.youtube.com/watch?v=N6dxrPLl9dQ)
 * [Wobbly Swarm](https://www.openprocessing.org/sketch/492096)
 * [Teleporting Dots](https://www.openprocessing.org/sketch/462297)
+* [3D SuperShapes](http://www.creativeapplications.net/linux/3d-supershapes-processing/46/)
 
 ## Computational components
 ### The _being_
