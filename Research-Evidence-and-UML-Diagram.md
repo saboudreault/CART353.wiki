@@ -10,6 +10,7 @@ That _being_ will emulate sentient creature, and have thoughts displayed on scre
 
 ## Sources & inspiration
 * [Mountain - David O'Reilly](https://www.youtube.com/watch?v=N6dxrPLl9dQ)
+![](http://cdn0.vox-cdn.com/assets/4691177/Mountain_2.png)
 
 This game is an important source for two reasons. The first part of this very small game is about creating your mountain, a process that is presumably determined from intimate answers from you. Like for instance talking about your mother. Or drawing your childhood.
 
@@ -18,6 +19,7 @@ This is a radical departure from traditionnal character creators that propose --
 Mountains also _think_ (a concept further expanded in O'Reilly's follow-up Everything). The thoughts varies from humoristic shower thoughts, to existential dread. Assigning there silly insecure feelings to a mountain is a very interesting way for us to anthropomorphize them into actual "beings", and I would like to use that as well.
 
 * [The Tamagotchi Effect - Wikipedia](https://en.wikipedia.org/wiki/Tamagotchi_effect)
+![](https://cdn.vox-cdn.com/uploads/chorus_asset/file/9426949/hands3.jpg)
 
 I think this is, conceptually, what interests me the most about tamagotchis. It was one of the first mainstream machines that showed how emotionally attached we can become to machines and software. This was made by having to consistently be a "good parent" to it, or else the creature would wither and die. The tamagotchi effect describes how symbiotic the relationship can become: the tamagotchi dies of no human are near, and humans might feel distressed if not near their tamagotchi.
 
