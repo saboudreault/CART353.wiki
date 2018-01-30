@@ -41,6 +41,7 @@ My target visuals. Blank page; white noise soundscape; something in the middle. 
 * [Tamagotchis](https://www.ebay.com/b/Tamagotchi/1084/bn_1930328)
 * [Mountain](https://www.youtube.com/watch?v=N6dxrPLl9dQ)
 * [Wobbly Swarm](https://www.openprocessing.org/sketch/492096)
+* [Teleporting Dots](https://www.openprocessing.org/sketch/462297)
 
 ## Computational components
 ### The _being_
